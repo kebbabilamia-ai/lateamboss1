@@ -1,0 +1,23 @@
+{
+  "name": "la-team-boss",
+  "version": "1.0.0",
+  "description": "LA TEAM BOSS - نظام إدارة كلان فري فاير",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["free-fire", "guild", "dashboard", "postgresql", "arabic"],
+  "author": "LA TEAM BOSS",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.15",
+    "chart.js": "^4.5.1",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.3.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0",
+    "pg": "^8.16.0"
+  }
+}
